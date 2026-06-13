@@ -1,0 +1,6 @@
+{
+  "name": "Archistruct",
+  "description": "Treyansh Construction & Interior portfolio website showcasing premium architectural design, precise construction and interior execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
